@@ -1,0 +1,35 @@
+### Test Profile Endpoint - Development
+GET http://localhost:5235/me
+Accept: application/json
+
+###
+
+### Test Profile Endpoint - Development HTTPS
+GET https://localhost:7231/me
+Accept: application/json
+
+###
+
+### Test Profile Endpoint with verbose output
+GET http://localhost:5235/me
+Accept: application/json
+
+###
+
+### Test multiple requests to verify dynamic timestamp and cat facts
+# Request 1
+GET http://localhost:5235/me
+Accept: application/json
+
+###
+
+# Request 2 (should have different timestamp and potentially different cat fact)
+GET http://localhost:5235/me
+Accept: application/json
+
+###
+
+# Request 3
+GET http://localhost:5235/me
+Accept: application/json
+
